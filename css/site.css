@@ -50,16 +50,6 @@ nav{gap:0 16px}
 ul{padding-left:1.2em}
 .btn.alt{background:#fff}
 .btn.alt:hover{background:var(--tint)}
-.quote{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;max-width:520px;width:100%;justify-self:center}
-.qtop{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.qtop img{width:120px}
-.quote dl{margin:14px 0}
-.quote dl div,.lines p{display:flex;justify-content:space-between;gap:16px;margin:0;padding:8px 0;border-top:1px solid var(--line)}
-.quote dt{color:var(--soft)}
-.quote dd{margin:0}
-.lines span:last-child{white-space:nowrap}
-.lines .tot{font-weight:700;border-top:2px solid #a32233}
-.quote small{color:var(--soft);font-size:14px}
 .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px}
 .feat h3{margin:0 0 4px}
 .feat p{margin:0}
@@ -79,3 +69,14 @@ ul{padding-left:1.2em}
 @media(max-width:900px){.hero{grid-template-columns:1fr}}
 figure{margin:0}
 figcaption{background:rgb(6 33 79/.82);padding:6px 12px;margin-top:10px;font-size:15px;width:fit-content}
+.duo{display:flex;align-items:flex-end;justify-content:center;gap:20px}
+.duo .tab{flex:0 1 350px}
+.duo .phone{flex:0 1 165px}
+.tab img,.phone img{display:block;width:100%;border:8px solid #14181d;border-radius:16px}
+.phone img{border-width:5px;border-radius:20px}
+.shots{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:24px}
+.shots figcaption,.phones figcaption{background:none;padding:0;color:var(--ink);width:auto}
+.shots b,.phones b{display:block;font-size:17px}
+.phones{display:flex;gap:24px;justify-content:center}
+.phones .phone{flex:0 1 210px}
+@media(max-width:900px){.shots{grid-template-columns:repeat(2,1fr)}}
