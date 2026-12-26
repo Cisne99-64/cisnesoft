@@ -80,3 +80,5 @@ figcaption{background:rgb(6 33 79/.82);padding:6px 12px;margin-top:10px;font-siz
 .phones{display:flex;gap:24px;justify-content:center}
 .phones .phone{flex:0 1 210px}
 @media(max-width:900px){.shots{grid-template-columns:repeat(2,1fr)}}
+.text{max-width:70ch}
+.text h2{font-size:23px;margin:1.5em 0 .3em}
